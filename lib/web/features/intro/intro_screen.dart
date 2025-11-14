@@ -1,0 +1,27 @@
+import 'package:commerce/web/features/home/home_screen.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+
+class IntroScreen extends ConsumerWidget {
+  static const path = '/';
+
+  const IntroScreen({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      Future.delayed(const Duration(seconds: 3), () {
+        if (context.mounted) {
+          context.pushReplacement(HomeScreen.path);
+        }
+      });
+    });
+
+    return Scaffold(
+      body: Center(
+        child: Text("환영합니다. 잠시 후 메인 페이지로 전환됩니다."),
+      ),
+    );
+  }
+}
