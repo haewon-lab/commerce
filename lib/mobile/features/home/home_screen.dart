@@ -47,9 +47,9 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 Text(
                   "안녕하세요, 고객님 👋",
                   style: TextStyle(
-                      fontSize: 22,
-                      fontFamily: "NotoSerif",
-                      fontWeight: FontWeight.w600
+                    fontSize: 22,
+                    fontFamily: "NotoSerif",
+                    fontWeight: FontWeight.w600
                   ),
                 ),
                 SizedBox(height: 16,),
@@ -58,7 +58,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                   child: PageView(
                     children: List.generate(
                       3,
-                          (i) => Container(
+                      (i) => Container(
                         margin: const EdgeInsets.only(right: 12),
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(12),
